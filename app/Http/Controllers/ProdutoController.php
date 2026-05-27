@@ -9,7 +9,7 @@ class ProdutoController extends Controller
     //
     public function index()
     {
-        $produtos = Produto::orderBy ('nome')->get();
+        $produtos = Produto::orderBy('nome')->get();
         return view('produtos.index', compact('produtos'));
     }
     public function store(Request $request)
